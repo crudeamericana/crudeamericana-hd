@@ -14655,6 +14655,55 @@
       "width": 1920,
       "height": 1080,
       "sha256": "2dca5e4e2aae6c2575877e7e690a57da4e18b1c44e7190db54256ccc209ee557"
+    },
+    {
+      "path": "stills/intake35-stills-2026-12-03/15-THE-SCANLINE.png",
+      "size": 305124,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "67cae5685647d0016ea6fdf209d37e4b6835d9b2f37102785a48fc86afdcb09e"
+    },
+    {
+      "path": "stills/intake35-stills-2026-12-03/16-THE-GLITCH-SLICES.png",
+      "size": 462041,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "986cd556a0a0012d44b6c374c97d3094555abc7ad0e5a6e8a75fcfe702b47854"
+    },
+    {
+      "path": "stills/intake35-stills-2026-12-03/17-THE-ASCII-FIELD.png",
+      "size": 398040,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "8da26e71a8037ba07d49f8ba348ad74bddbeca6fc2fe1a045e16caf2609e243a"
+    },
+    {
+      "path": "stills/intake35-stills-2026-12-03/18-THE-HALFTONE-GRADIENT.png",
+      "size": 321728,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "351a1ffb8ef4f72b0df52b5f92f8e4b93d8ed7a5f338e2021f2ca581c177970e"
+    },
+    {
+      "path": "stills/intake35-stills-2026-12-03/19-THE-WIREFRAME-TORUS.png",
+      "size": 411907,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "118fce3e4cfcd269ae2131a25b06e5a0eeb7acc21dc8b27fa03d1226c7812739"
+    },
+    {
+      "path": "stills/intake35-stills-2026-12-03/20-THE-METABALLS.png",
+      "size": 157219,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "9492ca1f699a3d312f9a0e1b613d2943b43c72f00031811fd238cb94a6c6c84f"
+    },
+    {
+      "path": "stills/intake35-stills-2026-12-03/21-THE-APOLLONIAN.png",
+      "size": 317029,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "928fa967a714e531a7a7cba21ecf7639a83cf2a8b1cb85424fba83e1799c0742"
     }
   ]
 }
