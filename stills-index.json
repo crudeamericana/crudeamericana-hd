@@ -14704,6 +14704,55 @@
       "width": 1920,
       "height": 1080,
       "sha256": "928fa967a714e531a7a7cba21ecf7639a83cf2a8b1cb85424fba83e1799c0742"
+    },
+    {
+      "path": "stills/intake35-stills-2026-12-03/22-THE-TRUCHET.png",
+      "size": 381224,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "b39d57083be0fef93e1d9cc1ddff1be5e74b83788671201e3aa3e1c82674eb78"
+    },
+    {
+      "path": "stills/intake35-stills-2026-12-03/23-THE-ESCHER-SCALES.png",
+      "size": 349594,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "61606c3fad946c01ca18afa18d8778c8e78faf130302fdb672ae68c2980e8eba"
+    },
+    {
+      "path": "stills/intake35-stills-2026-12-03/24-THE-PARTICLE-ORBITS.png",
+      "size": 591625,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "cfa8bbc73b693badd4a0e4675799eaef6d37785683b66afc402f1071cf0cbf0f"
+    },
+    {
+      "path": "stills/intake35-stills-2026-12-03/25-THE-GRAVITY-WELLS.png",
+      "size": 394952,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "9dceddad1594ff7cc27d0f922b751ea63ae523485a84b04b8e314c449fa7261b"
+    },
+    {
+      "path": "stills/intake35-stills-2026-12-03/26-THE-BAUHAUS-GRID.png",
+      "size": 275223,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "7bcabaf127edefda2295878b9398fafc0272a01b0a133d355924b64f4f33ce80"
+    },
+    {
+      "path": "stills/intake35-stills-2026-12-03/27-THE-SWISS-GRID.png",
+      "size": 272688,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "3f038d226e5de483300087b0690330f75dbc2ee1a906d8dc9130e411ac201960"
+    },
+    {
+      "path": "stills/intake35-stills-2026-12-03/28-THE-WIREFRAME-TERRAIN.png",
+      "size": 434794,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "de4fd3eb2faad11b7384843d8e6fbb325a96a7a76682ae450e56962313601003"
     }
   ]
 }
