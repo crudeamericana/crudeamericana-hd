@@ -14942,6 +14942,48 @@
       "width": 1920,
       "height": 1080,
       "sha256": "98a5db3e4681f28d4f860732ecf135c8a30e7142eb8443ef25ebc1f1563ef6b6"
+    },
+    {
+      "path": "stills/intake35-stills-2026-12-03/73-THE-BORROMEAN-RINGS.png",
+      "size": 242903,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "a26ab31a501834975b376ebb478e831cf4c596e00cd24fcdea26358c2eb39740"
+    },
+    {
+      "path": "stills/intake35-stills-2026-12-03/74-THE-TREFOIL-KNOT.png",
+      "size": 407267,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "3ba5ee0cbe6bfd271bf223346ee4fd690a73003e370d8edb9ac9ee44b795cce6"
+    },
+    {
+      "path": "stills/intake35-stills-2026-12-03/75-THE-WORMHOLE.png",
+      "size": 468305,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "f050295d7363caa80c25c3d2927269ea9d4bac8f8ab27dd99fa86a8ea8d21a75"
+    },
+    {
+      "path": "stills/intake35-stills-2026-12-03/76-THE-GEODESIC-DOME.png",
+      "size": 485326,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "25682489641913bb43a2e020dd906cffdec8f3a6d317859578d70960bd3e770b"
+    },
+    {
+      "path": "stills/intake35-stills-2026-12-03/77-THE-PLATONIC-NEST.png",
+      "size": 176753,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "44f3d501420a5eb50e62cd9306ed66abb24142f241d9af7658fc9c7ea3e3cf3b"
+    },
+    {
+      "path": "stills/intake35-stills-2026-12-03/78-THE-HILBERT-CUBE.png",
+      "size": 349077,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "2a0748b9867ca2fcba1f95449c334687ab7ed8cbd20dc76125c521cf28174c14"
     }
   ]
 }
