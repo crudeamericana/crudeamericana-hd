@@ -14900,6 +14900,48 @@
       "width": 1920,
       "height": 1080,
       "sha256": "4449b2718a91598d128e45b389b1c20d530f44fc76d8bf4a7c8ffa64a1d9b03c"
+    },
+    {
+      "path": "stills/intake35-stills-2026-12-03/67-THE-TESSERACT.png",
+      "size": 406816,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "ceec13311505e6df9c14a9f6a1a397a4eca79e5f0b26b4b778761a63fb022d0e"
+    },
+    {
+      "path": "stills/intake35-stills-2026-12-03/68-THE-ENNEPER-SURFACE.png",
+      "size": 403902,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "b2eb54ab2341bdaf221efb5f6be693f72da756afa1f1435dc5607aa5cc1ba265"
+    },
+    {
+      "path": "stills/intake35-stills-2026-12-03/69-THE-DINI-SURFACE.png",
+      "size": 299146,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "2137db89c0087257882f59e213b840d5d68ee2cbe0d47827645e7d9c81d5ac3e"
+    },
+    {
+      "path": "stills/intake35-stills-2026-12-03/70-THE-HOPF-FIBRATION.png",
+      "size": 285894,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "1ab77fa09206a78f7222ba47d15d0b463c93ef90287e7eff89c99e2e31a0cc92"
+    },
+    {
+      "path": "stills/intake35-stills-2026-12-03/71-THE-CLIFFORD-TORUS.png",
+      "size": 491108,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "4ebb4ef84605e861f2c5f9915e025894d226b22639b282c72cb3b2c81c89e661"
+    },
+    {
+      "path": "stills/intake35-stills-2026-12-03/72-THE-PENROSE-STAIRS.png",
+      "size": 343658,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "98a5db3e4681f28d4f860732ecf135c8a30e7142eb8443ef25ebc1f1563ef6b6"
     }
   ]
 }
