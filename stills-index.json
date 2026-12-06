@@ -15068,6 +15068,48 @@
       "width": 1920,
       "height": 1080,
       "sha256": "af42610b8362d58c6e2ef3735bead9dcc47520d4ce853718578514d3bb314b43"
+    },
+    {
+      "path": "stills/intake35-stills-2026-12-03/91-THE-ULAM-SPIRAL.png",
+      "size": 596655,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "b8e1d4b174b2f96f6e70c830070b7b9ca5f657ce0793ef8a82642d90572c90de"
+    },
+    {
+      "path": "stills/intake35-stills-2026-12-03/92-THE-RECAMAN-ARCS.png",
+      "size": 237768,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "77a9aa5d7d2030825e76055248f2d48cdb02f590db0c255fd4bc15f08b7e647f"
+    },
+    {
+      "path": "stills/intake35-stills-2026-12-03/93-THE-COLLATZ-TREE.png",
+      "size": 367715,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "701d7e0cd65ab270e2ab848a5536ec9c9c5eec452d22084e0164ca0c4702a8d0"
+    },
+    {
+      "path": "stills/intake35-stills-2026-12-03/94-THE-CARDIOID-CAUSTIC.png",
+      "size": 479144,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "28110b44e42329cf071ef6058bc1af6d7acebce19d096db78a4c7c78a33f8bd6"
+    },
+    {
+      "path": "stills/intake35-stills-2026-12-03/95-THE-HEXAGONAL-COLUMNS.png",
+      "size": 471320,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "ec76ba251d1b0c53832d561463e0538d5c2142a52682a23a03722d60aaf1a360"
+    },
+    {
+      "path": "stills/intake35-stills-2026-12-03/96-THE-SLIME-MOLD.png",
+      "size": 250037,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "3ed271289b4d7dd86e6ecc6d76ddec388c22398d4b17dd4c3252f7862ebf5b8c"
     }
   ]
 }
