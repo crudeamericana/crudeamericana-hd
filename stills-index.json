@@ -14606,6 +14606,55 @@
       "width": 1920,
       "height": 1080,
       "sha256": "e2350e24c846a1ba4f29b3f2c072685c33d0ac6ec4b896ce6c7f323a97e9222b"
+    },
+    {
+      "path": "stills/intake35-stills-2026-12-03/08-THE-VORONOI.png",
+      "size": 330344,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "22ded1990a2a87dcd5b72bd969a1ccc6809bd15fbac7caa50b3fce46806cca32"
+    },
+    {
+      "path": "stills/intake35-stills-2026-12-03/09-THE-FLOW-FIELD.png",
+      "size": 788955,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "6329e684aae2ac109f60339c519d2721551ea14b24d2f036ef5bd2f6eb039cef"
+    },
+    {
+      "path": "stills/intake35-stills-2026-12-03/10-THE-KALEIDOSCOPE.png",
+      "size": 336338,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "c215b9e00fc45845292427f4cb66493328c49a91fec0953c32513ceee6f7ce76"
+    },
+    {
+      "path": "stills/intake35-stills-2026-12-03/11-THE-RAYMARCH-TUNNEL.png",
+      "size": 351468,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "ff73335b3f1e2882b513b5a71fe4ee67c64dfb3258a0ec7dc51e73f45aac14a3"
+    },
+    {
+      "path": "stills/intake35-stills-2026-12-03/12-THE-REACTION-DIFFUSION.png",
+      "size": 442395,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "8906c46570b3c6ac676dc1155eb65757ad034f4664167d7f8fc18673217029f8"
+    },
+    {
+      "path": "stills/intake35-stills-2026-12-03/13-THE-L-SYSTEM.png",
+      "size": 367116,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "4e8d7dfe16e392f0a215afdc956f9add8b7cd7e13729aa7e0d36490946857059"
+    },
+    {
+      "path": "stills/intake35-stills-2026-12-03/14-THE-MOIRE.png",
+      "size": 515667,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "2dca5e4e2aae6c2575877e7e690a57da4e18b1c44e7190db54256ccc209ee557"
     }
   ]
 }
