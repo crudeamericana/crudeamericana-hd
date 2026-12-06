@@ -14984,6 +14984,48 @@
       "width": 1920,
       "height": 1080,
       "sha256": "2a0748b9867ca2fcba1f95449c334687ab7ed8cbd20dc76125c521cf28174c14"
+    },
+    {
+      "path": "stills/intake35-stills-2026-12-03/79-THE-SIERPINSKI-TETRAHEDRON.png",
+      "size": 230839,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "3346fab938a7068d0dfaea38edb3732444a5edf54a6be326f5d385b90fe2fdeb"
+    },
+    {
+      "path": "stills/intake35-stills-2026-12-03/80-THE-KOCH-ISLAND.png",
+      "size": 279913,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "09519d50f2a7444fd91b1842fbf0efa2ebaf238434c91fe288438cf8dc29b0a9"
+    },
+    {
+      "path": "stills/intake35-stills-2026-12-03/81-THE-DRAGON-CURVE.png",
+      "size": 420533,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "d4e44f6bb4320d93ede6f49554fc43699d6454d05e50c830b5f9f2582d1c1b4a"
+    },
+    {
+      "path": "stills/intake35-stills-2026-12-03/82-THE-SUBDIVISION.png",
+      "size": 506694,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "f10e426dced62c7d90d25f5531523fcd8dd25953a2fd3703a2ac985842403819"
+    },
+    {
+      "path": "stills/intake35-stills-2026-12-03/83-THE-MANDELBULB.png",
+      "size": 409650,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "52faec3ebf41bcd653813d14873bba6bdcefff8c63a8a66f58ea64c4c440b09f"
+    },
+    {
+      "path": "stills/intake35-stills-2026-12-03/84-THE-NEWTON-BASINS.png",
+      "size": 428580,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "76acc6f5f633def71b24bea63fcbfdfa39ff0f909ba8dc0860ffee1f9cafb3c2"
     }
   ]
 }
