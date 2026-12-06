@@ -14753,6 +14753,55 @@
       "width": 1920,
       "height": 1080,
       "sha256": "de4fd3eb2faad11b7384843d8e6fbb325a96a7a76682ae450e56962313601003"
+    },
+    {
+      "path": "stills/intake35-stills-2026-12-03/29-THE-POINT-CLOUD.png",
+      "size": 409589,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "efed96de5a1ea9c74fbddbb441ed95f6a5399c3020bc363b664ea6413cfc3e23"
+    },
+    {
+      "path": "stills/intake35-stills-2026-12-03/30-THE-SPLINE-RIBBONS.png",
+      "size": 344164,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "cfda9b905d0ff53f68ce30a126df6cb7862a55f61db3fea51c84cf0319f513e5"
+    },
+    {
+      "path": "stills/intake35-stills-2026-12-03/31-THE-CHROME-BLOBS.png",
+      "size": 345377,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "b7a70d2c0ddaa5c194a64a59da9806efcf8161744174f0daf2c0ac8f69fd3a95"
+    },
+    {
+      "path": "stills/intake35-stills-2026-12-03/32-THE-NEON-TUBES.png",
+      "size": 358452,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "b1706bea428d7631dc9b437b5c6c0fe009674eafc53a9962763384dc84ef7966"
+    },
+    {
+      "path": "stills/intake35-stills-2026-12-03/33-THE-WORD-FIELD.png",
+      "size": 333625,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "5f9bbc50d7ffa95ff7a59a38e4967f0339be980f60c0e1e41cbcdd8ee331d1a1"
+    },
+    {
+      "path": "stills/intake35-stills-2026-12-03/34-THE-SLIT-SCAN.png",
+      "size": 404454,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "aaf798ee9f88a6f090fde9c974d2b905eb3711e1674e8c757cd46b7dcdeb7d3d"
+    },
+    {
+      "path": "stills/intake35-stills-2026-12-03/35-THE-EXTRUSION.png",
+      "size": 342902,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "4b00a792c29b3d96720c1add10156c437c3520fe9165e584eff3843fd311af65"
     }
   ]
 }
