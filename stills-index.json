@@ -15236,6 +15236,48 @@
       "width": 1920,
       "height": 1080,
       "sha256": "128929a7951283f25461515b55bea8328990bbd090215935b6b5a08b56c2ceb5"
+    },
+    {
+      "path": "stills/intake35-stills-2026-12-03/145-THE-FOLDED-STRATA.png",
+      "size": 347525,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "379e7328a32bb1f2adc3c7079eb925f7608b35667be3b7c7390b769d312384ff"
+    },
+    {
+      "path": "stills/intake35-stills-2026-12-03/146-THE-PAISLEY-FIELD.png",
+      "size": 272060,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "36315f81bf2b6c7680ec7e2e4a3830865dbe5af669d3cb12f691e1c5a11864c1"
+    },
+    {
+      "path": "stills/intake35-stills-2026-12-03/147-THE-KNIT-STITCHES.png",
+      "size": 418057,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "12f25be6dbf669e66d26e22b4ca40ef0f1b0e155204a82dfa1a8ff9353ffc35d"
+    },
+    {
+      "path": "stills/intake35-stills-2026-12-03/148-THE-CIRCUIT-BOARD.png",
+      "size": 459531,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "183d927db77030095a2e0eedf7b6aa717b5b74b9c94fe5789025f36ad82d9858"
+    },
+    {
+      "path": "stills/intake35-stills-2026-12-03/149-THE-QR-CODE.png",
+      "size": 216963,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "50ef759f6f7c9f5965ad22420fed1d72a91dd43e1147ac68b84b7f3c37caa9fa"
+    },
+    {
+      "path": "stills/intake35-stills-2026-12-03/150-THE-CHROMATOGRAM.png",
+      "size": 409761,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "d86bb4b949a3df0fbd36480376a25ad76241045fdfd38382d29676ce7c45621a"
     }
   ]
 }
