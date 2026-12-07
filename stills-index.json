@@ -15446,6 +15446,48 @@
       "width": 1920,
       "height": 1080,
       "sha256": "a1f994fab425f17de83806410b1f608a4de45daf728a136848eeacb8cb408c41"
+    },
+    {
+      "path": "stills/intake35-stills-2026-12-03/175-THE-ARNOLD-CAT-MAP.png",
+      "size": 427166,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "bac9f5edb65a1f1449f7b238a20ff499d22725323272672a528e44fae664e94e"
+    },
+    {
+      "path": "stills/intake35-stills-2026-12-03/176-THE-STANDARD-MAP.png",
+      "size": 782312,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "709c179cf8f46ede222d91a11a2fdf22f31fb2cfc35faf519d8ee3b015a3f837"
+    },
+    {
+      "path": "stills/intake35-stills-2026-12-03/177-THE-CLIFFORD-ATTRACTOR.png",
+      "size": 352822,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "fb8f313e90f556579bbc1ab57667ee45b0dde46da340cd17633ea294f40c5c24"
+    },
+    {
+      "path": "stills/intake35-stills-2026-12-03/178-THE-STERN-BROCOT-TREE.png",
+      "size": 487347,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "a518a2a00712278a15d4724d9c3de9ddef159e6431901a06f4ee21ed723dad68"
+    },
+    {
+      "path": "stills/intake35-stills-2026-12-03/179-THE-FANO-PLANE.png",
+      "size": 224190,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "f9a658015655e7c6df70a89376acaa3ea9b4a3a1791ad214dc1c67981c55c395"
+    },
+    {
+      "path": "stills/intake35-stills-2026-12-03/180-THE-RAMSEY-GRAPH.png",
+      "size": 496637,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "96818ff1393fe2f7c59678b1346423750a8bd59a2efe3b1f33d05029ccf2da45"
     }
   ]
 }
