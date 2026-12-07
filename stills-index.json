@@ -15488,6 +15488,48 @@
       "width": 1920,
       "height": 1080,
       "sha256": "96818ff1393fe2f7c59678b1346423750a8bd59a2efe3b1f33d05029ccf2da45"
+    },
+    {
+      "path": "stills/intake35-stills-2026-12-03/181-THE-SQUARING-THE-SQUARE.png",
+      "size": 341181,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "990a45df33519b4ff9bcc884f35851a1d3d3da8d98bffa063d3a4d160f9653ae"
+    },
+    {
+      "path": "stills/intake35-stills-2026-12-03/182-THE-PENTOMINO-TILING.png",
+      "size": 309434,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "7294d397f1093dfa8996df38f21c740a4c0db5cdb49af26dd02c9609b4f8ff63"
+    },
+    {
+      "path": "stills/intake35-stills-2026-12-03/183-THE-N-QUEENS.png",
+      "size": 409611,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "d376088b6999c4bf5a2a9a21f1dd53a5d0e3ea3c847c0273d9ecd600b19bb347"
+    },
+    {
+      "path": "stills/intake35-stills-2026-12-03/184-THE-TSP-TOUR.png",
+      "size": 328729,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "279cb4d6fd5bd82c17241f9c545ea18b8fccbcca25b02be3ad2acf8580a81511"
+    },
+    {
+      "path": "stills/intake35-stills-2026-12-03/185-THE-PERSISTENT-HOMOLOGY.png",
+      "size": 355406,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "607d81dbb94262f93a489157076ecffaf4612fb90d7b77f1ecf9cb0b49a596a9"
+    },
+    {
+      "path": "stills/intake35-stills-2026-12-03/186-THE-SMALL-WORLD-NETWORK.png",
+      "size": 220075,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "ab4bb25599bb51c2193d02f58f54153560194208652e10a8890e3c512ec5b677"
     }
   ]
 }
