@@ -15404,6 +15404,48 @@
       "width": 1920,
       "height": 1080,
       "sha256": "d80399fa6fa259dc2480c99d96a0344a829a6be3c0c25fca7b5260e2bca4a240"
+    },
+    {
+      "path": "stills/intake35-stills-2026-12-03/169-THE-AMMONITE-SUTURE.png",
+      "size": 310736,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "01323bc2cf4a61e53b654cb7f6ac9cb032ffd645c3be06f2b6acad9230071cbf"
+    },
+    {
+      "path": "stills/intake35-stills-2026-12-03/170-THE-EXCITABLE-SPIRALS.png",
+      "size": 268334,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "de7df5199c07f05ae612fb56749c260a6e27790bb8ba1150ccd4b93884ce8c08"
+    },
+    {
+      "path": "stills/intake35-stills-2026-12-03/171-THE-ISING-DOMAINS.png",
+      "size": 416727,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "1927cf935ca6cddedf3c54a76d8dbaebee32cf551993b32691b74dbf26294c73"
+    },
+    {
+      "path": "stills/intake35-stills-2026-12-03/172-THE-KURAMOTO-FIREFLIES.png",
+      "size": 383396,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "a81fb9126b70a83fc08c23eba10a29792fa40986c0bcd108e56011bdae7f9950"
+    },
+    {
+      "path": "stills/intake35-stills-2026-12-03/173-THE-PERCOLATION-CLUSTERS.png",
+      "size": 390220,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "df4a8f5b1bf2429cb7f8c2ac401e6eb8baf056860da7c53679f689d95a3197fc"
+    },
+    {
+      "path": "stills/intake35-stills-2026-12-03/174-THE-TRAFFIC-SPACETIME.png",
+      "size": 393499,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "a1f994fab425f17de83806410b1f608a4de45daf728a136848eeacb8cb408c41"
     }
   ]
 }
