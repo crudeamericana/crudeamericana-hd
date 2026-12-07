@@ -15278,6 +15278,48 @@
       "width": 1920,
       "height": 1080,
       "sha256": "d86bb4b949a3df0fbd36480376a25ad76241045fdfd38382d29676ce7c45621a"
+    },
+    {
+      "path": "stills/intake35-stills-2026-12-03/151-THE-LAUE-DIFFRACTION.png",
+      "size": 390892,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "08fa8fec2e68721d149b4f3d6284e1f3f9c39e09b8690e848a70d7e47ac4ee16"
+    },
+    {
+      "path": "stills/intake35-stills-2026-12-03/152-THE-FRESNEL-ZONE-PLATE.png",
+      "size": 351217,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "45ee303db3c4735e11ba7cda5824a8c8d0c2bce0b7b5eb6fc5d783ef90d58c42"
+    },
+    {
+      "path": "stills/intake35-stills-2026-12-03/153-THE-EINSTEIN-RING.png",
+      "size": 371575,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "cb6dc1c89b8dd29ec948cf87ed08d52133decd6abd8d1cf967cde1feee296888"
+    },
+    {
+      "path": "stills/intake35-stills-2026-12-03/154-THE-VON-KARMAN-STREET.png",
+      "size": 320799,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "0e181ac89288165e4064cc1e5acb837ad30d2bfa7d0dba0909dacf9f59169b8d"
+    },
+    {
+      "path": "stills/intake35-stills-2026-12-03/155-THE-KELVIN-WAKE.png",
+      "size": 354455,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "604d643dc4ab6c80b7b0884aff5f4a548c25ff1093f96e61e7fc0c1fee425550"
+    },
+    {
+      "path": "stills/intake35-stills-2026-12-03/156-THE-HIGHWAY-INTERCHANGE.png",
+      "size": 199735,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "44c7c345216444fd33467d16d73179da13aa6f173ede21772ad1a124ba6912b9"
     }
   ]
 }
