@@ -15110,6 +15110,48 @@
       "width": 1920,
       "height": 1080,
       "sha256": "3ed271289b4d7dd86e6ecc6d76ddec388c22398d4b17dd4c3252f7862ebf5b8c"
+    },
+    {
+      "path": "stills/intake35-stills-2026-12-03/127-THE-LOZENGE-HEXAGON.png",
+      "size": 339274,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "72d21ff4e73ff17c6ef4d9aceba27266e594992eb25546221295297f11fb8b76"
+    },
+    {
+      "path": "stills/intake35-stills-2026-12-03/128-THE-FORD-CIRCLES.png",
+      "size": 387181,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "18b02adc673b517ba77d9f58a21dd26d66bf2e3e5ed355d56d6efd7b8f561bb3"
+    },
+    {
+      "path": "stills/intake35-stills-2026-12-03/129-THE-STEINER-CHAIN.png",
+      "size": 380981,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "025c2c0520478fb70d7f92a09a58c111108f3bee83884cc7fb6784b9d28da1b2"
+    },
+    {
+      "path": "stills/intake35-stills-2026-12-03/130-THE-KANIZSA-ILLUSION.png",
+      "size": 211138,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "500db2819fe662500a493ce44bfa4507c4fce61a30a73cc3f0c4e9c08d16104f"
+    },
+    {
+      "path": "stills/intake35-stills-2026-12-03/131-THE-APERTURE-IRIS.png",
+      "size": 331351,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "b80abc553c9ed0955edd7c69ba3d1cd8317b14e59083898ae03e1e0c43a6e42c"
+    },
+    {
+      "path": "stills/intake35-stills-2026-12-03/132-THE-GEAR-TRAIN.png",
+      "size": 435937,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "b780ddc81c18a1acc97092098dabbe7b6e86213ba381ed9d2fa61d2f636a2de7"
     }
   ]
 }
