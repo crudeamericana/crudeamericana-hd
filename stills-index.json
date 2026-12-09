@@ -15698,6 +15698,48 @@
       "width": 1920,
       "height": 1080,
       "sha256": "128cb6cc9762842fcd956a679cd5c35b7b124be4d441ef18ba516b60902d9cfa"
+    },
+    {
+      "path": "stills/intake35-stills-2026-12-03/241-THE-ESCALATOR-HALL.png",
+      "size": 314864,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "c9f71ab67611dc2bdb28086f342389628e2d791909462ff1e16509c671af3544"
+    },
+    {
+      "path": "stills/intake35-stills-2026-12-03/242-THE-LOCKER-ROOM.png",
+      "size": 266292,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "4c58cc909c0a448bf616914640cce8edd0e0e1f71e6690afcbc2e568f3f24371"
+    },
+    {
+      "path": "stills/intake35-stills-2026-12-03/243-THE-MOTEL-WALKWAY.png",
+      "size": 243234,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "b48b05fb4e861e1e80fa17bc049f33e66c2539d4f740351b1310c2ecbc1b1dfe"
+    },
+    {
+      "path": "stills/intake35-stills-2026-12-03/244-THE-TRAIN-CARRIAGE.png",
+      "size": 413638,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "b4054d63f984e7f7eeeafb6ab34a4ec355424870cd3de5240f3a00f091b1189a"
+    },
+    {
+      "path": "stills/intake35-stills-2026-12-03/245-THE-MUSEUM-GALLERY.png",
+      "size": 220599,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "f56cbf69a52d09e1b1ad9307c50a0d8babd802c9146e108f83c38fc213f8a2b4"
+    },
+    {
+      "path": "stills/intake35-stills-2026-12-03/246-THE-THRESHOLDS.png",
+      "size": 369183,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "c0b16076b69493683ad766b35d9dc66f37e10c701a8457d822df75dbd393c44a"
     }
   ]
 }
