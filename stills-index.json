@@ -15614,6 +15614,48 @@
       "width": 1920,
       "height": 1080,
       "sha256": "bd7c4f50646c59ba6219207ec0e7fe8a69a9027a99def5fa32c54e636fb0fa3c"
+    },
+    {
+      "path": "stills/intake35-stills-2026-12-03/229-THE-ATRIUM.png",
+      "size": 283832,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "5ddeaf6f5d1aa93302a1c183e8e6fe74e94dea49aa468543f74d1ee9f3bda851"
+    },
+    {
+      "path": "stills/intake35-stills-2026-12-03/230-THE-EMPTY-MALL.png",
+      "size": 336930,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "9b00b7c84f857953c181804ab19864bb9405fddecd5fdb28cd75371bba6a128e"
+    },
+    {
+      "path": "stills/intake35-stills-2026-12-03/231-THE-LAUNDROMAT.png",
+      "size": 410489,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "77fe92fabc16615c288cb1e392b6e02461768f4c61851a08d17db2be8674e581"
+    },
+    {
+      "path": "stills/intake35-stills-2026-12-03/232-THE-HOSPITAL-CORRIDOR.png",
+      "size": 302477,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "93d28cae1e10c1f9e6470c33e3cf9febaef3f7b005a7a5797b623d89055acec2"
+    },
+    {
+      "path": "stills/intake35-stills-2026-12-03/233-THE-LIBRARY-STACKS.png",
+      "size": 269623,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "f4490f2ebb87d4d1183d592d079dd6291b809966980bf3ed9036376b232b3b71"
+    },
+    {
+      "path": "stills/intake35-stills-2026-12-03/234-THE-WAREHOUSE-AISLE.png",
+      "size": 370116,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "5eeb5ba77df0b3ad7e37003238254fe28d9d372aa38bc712fa0efaf7e57d212b"
     }
   ]
 }
