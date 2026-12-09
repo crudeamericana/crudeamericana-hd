@@ -15530,6 +15530,48 @@
       "width": 1920,
       "height": 1080,
       "sha256": "ab4bb25599bb51c2193d02f58f54153560194208652e10a8890e3c512ec5b677"
+    },
+    {
+      "path": "stills/intake35-stills-2026-12-03/217-THE-HOTEL-CORRIDOR.png",
+      "size": 274770,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "f4e8c40af5ba2ff5bf91fd693a8596fd3ee5a89a3d8bcdfbdbc4f74b95d0d9d4"
+    },
+    {
+      "path": "stills/intake35-stills-2026-12-03/218-THE-EMPTY-POOL.png",
+      "size": 328776,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "79326896997ced009ca7db93be4392ef34747ab41716d76093270b25211e57c4"
+    },
+    {
+      "path": "stills/intake35-stills-2026-12-03/219-THE-PARKING-STRUCTURE.png",
+      "size": 332242,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "19904e6d441f147d3d4a02e3a05c4b5e2550ef78e884542bf0d99f810c94d75d"
+    },
+    {
+      "path": "stills/intake35-stills-2026-12-03/220-THE-STAIRWELL-DOWN.png",
+      "size": 236644,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "bd1834fbc6aa7903a24f014af2cbcac24cd9ce3d73028f58c6d214ddce36b9c4"
+    },
+    {
+      "path": "stills/intake35-stills-2026-12-03/221-THE-ELEVATOR-LOBBY.png",
+      "size": 242259,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "3afb0f5f76b022af4a3a0e077861b7d35f7648d13139d0bd24e587d1ff1a7f7e"
+    },
+    {
+      "path": "stills/intake35-stills-2026-12-03/222-THE-AIRPORT-TERMINAL.png",
+      "size": 376357,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "44870502d6e74ab21051b772ca4e3881806a7508c1146994494ecaad2bdb7387"
     }
   ]
 }
