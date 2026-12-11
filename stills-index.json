@@ -15740,6 +15740,48 @@
       "width": 1920,
       "height": 1080,
       "sha256": "c0b16076b69493683ad766b35d9dc66f37e10c701a8457d822df75dbd393c44a"
+    },
+    {
+      "path": "stills/intake35-stills-2026-12-03/247-THE-SERVER-HALL.png",
+      "size": 402464,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "cf33541fee710448a7a33ddb4d163291bfdfd40fb0b91563894e6d8356de90b4"
+    },
+    {
+      "path": "stills/intake35-stills-2026-12-03/248-THE-AQUARIUM-TUNNEL.png",
+      "size": 266163,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "89426635fd5e0cbbb03c5666f462f676bb9ce3245393eb9a473095db29c1e0fa"
+    },
+    {
+      "path": "stills/intake35-stills-2026-12-03/249-THE-PRISON-CELLBLOCK.png",
+      "size": 439942,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "2b2944d1c464edf49ead9ab9a43e94a4df7cceb4969bac5840235dd6a677a6b1"
+    },
+    {
+      "path": "stills/intake35-stills-2026-12-03/250-THE-ANECHOIC-CHAMBER.png",
+      "size": 446481,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "13aa6c162b51cc5e8e4ff5457c7a165fd456bcfd7fdad061b6f85cfb38454273"
+    },
+    {
+      "path": "stills/intake35-stills-2026-12-03/251-THE-ICE-RINK.png",
+      "size": 179060,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "60434850360bc677a2a56b1d6643699d887ce94f50a8a9ef08cc520b2bd429a5"
+    },
+    {
+      "path": "stills/intake35-stills-2026-12-03/252-THE-CHAPEL-NAVE.png",
+      "size": 348546,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "58fc78c34bfbef9749c141545b972e2b93f6c8867e39d6e9eba6a0df0d8b8de2"
     }
   ]
 }
