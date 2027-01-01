@@ -18400,6 +18400,41 @@
       "width": 1920,
       "height": 1080,
       "sha256": "b9b6ac054a86d2206bd6d1781eb7c463f057a980edf5268197c699271ec838f3"
+    },
+    {
+      "path": "stills/intake41-stills-2026-12-31/intake41-01.png",
+      "size": 4458665,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "daa953dbb8cbdbbdaff714f869cf8ecafd4ceef56aeed2c5b8258c42fc0ec685"
+    },
+    {
+      "path": "stills/intake41-stills-2026-12-31/intake41-02.png",
+      "size": 4808363,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "669289d048072df69fb6a031bf6564f57b1124dbd718fe198de953d230eea3d8"
+    },
+    {
+      "path": "stills/intake41-stills-2026-12-31/intake41-03.png",
+      "size": 4388173,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "c61d02ccb5f6be26cd279c0ce14387f4f3c9e6881105c3c6f50b8e3c7b568828"
+    },
+    {
+      "path": "stills/intake41-stills-2026-12-31/intake41-04.png",
+      "size": 4673979,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "45b8ef2fb0cb974824530cbee4d5db2f8410e61363cb6d21170eafd6c54f0135"
+    },
+    {
+      "path": "stills/intake41-stills-2026-12-31/intake41-05.png",
+      "size": 4175433,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "c42fbf51a1399235913da90515dbee96402f4b5ed97c604515c674f475540539"
     }
   ]
 }
